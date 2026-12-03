@@ -1,7 +1,8 @@
 # See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
 
 # dependencies
-/node_modules
+/node_modules/
+/.npm-cache/
 /.pnp
 .pnp.*
 .yarn/*
@@ -11,7 +12,8 @@
 !.yarn/versions
 
 # testing
-/coverage
+/coverage/
+/.eslintcache
 
 # next.js
 /.next/
@@ -22,6 +24,7 @@
 
 # misc
 .DS_Store
+Thumbs.db
 *.pem
 
 # debug
@@ -40,4 +43,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
-/.npm-cache/
+# local source material and unused artwork
+/Bhuwan_Suthar_Resume.pdf
+/public/assets/backend-hero.webp
