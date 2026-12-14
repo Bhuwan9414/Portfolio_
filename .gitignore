@@ -46,3 +46,4 @@ next-env.d.ts
 # local source material and unused artwork
 /Bhuwan_Suthar_Resume.pdf
 /public/assets/backend-hero.webp
+/*.zip

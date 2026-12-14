@@ -3,13 +3,16 @@ const skills = [
   { name: "Backend", items: ["Node.js", "Express.js", "REST APIs", "JWT", "bcrypt", "Zod"] },
   { name: "Databases and caching", items: ["PostgreSQL", "MongoDB", "Redis"] },
   { name: "Frontend", items: ["React.js", "HTML", "CSS", "Tailwind CSS"] },
-  { name: "DevOps and tools", items: ["Docker", "Kubernetes fundamentals", "Git", "GitHub", "Linux", "Ubuntu", "Postman", "Node-RED", "VS Code"] },
+  { name: "DevOps and tools", items: ["Docker", "Kubernetes fundamentals", "Git", "GitHub", "Linux", "Ubuntu", "Postman", "VS Code"] },
 ];
 
 export default function About() {
   return (
-    <section id="about" className="site-shell section-space">
-      <h2 className="section-heading" data-reveal>Technical skills</h2>
+    <section id="skills" className="site-shell section-space">
+      <div className="section-intro" data-reveal>
+        <p className="section-kicker">03 / Skills</p>
+        <h2 className="section-heading">Technical skills</h2>
+      </div>
       <dl className="skills-grid" data-reveal>
         {skills.map(({ name, items }) => (
           <div key={name} className="skill-panel">
@@ -20,7 +23,10 @@ export default function About() {
           </div>
         ))}
       </dl>
-      <h2 className="section-heading education-heading" data-reveal>Education & training</h2>
+      <div className="section-intro education-heading" data-reveal>
+        <p className="section-kicker">04 / Education</p>
+        <h2 className="section-heading">Education & training</h2>
+      </div>
       <div className="education-grid" data-reveal>
         <article className="skill-panel">
           <p className="mb-3 text-sm text-violet-300">2022–2026 · CGPA 8.15</p>
